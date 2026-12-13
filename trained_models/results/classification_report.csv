@@ -1,0 +1,6 @@
+
+Model,Accuracy,Precision,Recall,F1-Score
+SVM,,,,
+Random Forest,,,,
+1D-CNN,,,,
+CNN-LSTM,,,,
