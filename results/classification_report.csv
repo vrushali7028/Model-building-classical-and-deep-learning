@@ -1,0 +1,45 @@
+
+import pandas as pd
+import os
+
+os.makedirs("results", exist_ok=True)
+
+results = [
+    {
+        "Model": "SVM",
+        "Accuracy": 0.0,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1 Score": 0.0
+    },
+    {
+        "Model": "Random Forest",
+        "Accuracy": 0.0,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1 Score": 0.0
+    },
+    {
+        "Model": "1D-CNN",
+        "Accuracy": 0.0,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1 Score": 0.0
+    },
+    {
+        "Model": "CNN-LSTM",
+        "Accuracy": 0.0,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1 Score": 0.0
+    }
+]
+
+df = pd.DataFrame(results)
+
+df.to_csv(
+    "results/classification_report.csv",
+    index=False
+)
+
+print("Classification report template created!")
