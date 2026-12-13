@@ -1,8 +1,14 @@
+
+# Speech Emotion Recognition Project Dependencies
+
 numpy
 pandas
+librosa
+soundfile
 scikit-learn
+tensorflow
 matplotlib
 seaborn
 joblib
-tensorflow
-librosa
+scipy
+
